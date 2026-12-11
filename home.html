@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Attendance Management System</title>
+    <style>
+        * { box-sizing: border-box; }
+        body { font-family: Arial, Helvetica, sans-serif; margin: 0; background: #f2f2f2; color: #222; }
+        header { background: #24577a; color: white; padding: 18px 24px; }
+        header h1 { margin: 0; font-size: 1.3rem; }
+        .card { max-width: 500px; margin: 40px auto; padding: 28px; background: white;
+                border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,.1); }
+        h2 { margin-top: 0; color: #24577a; }
+        a.link { display: block; padding: 12px 14px; margin-bottom: 10px; border: 1px solid #ccc;
+                 border-radius: 4px; color: #24577a; text-decoration: none; font-weight: bold; }
+        a.link:hover { background: #e8f0f6; border-color: #24577a; }
+        small { display: block; color: #666; font-weight: normal; }
+    </style>
+</head>
+<body>
+    <header><h1>Attendance Management System</h1></header>
+    <main class="card">
+        <h2>Menu</h2>
+        <a class="link" href="login.php">Login <small>Sign in to your account</small></a>
+        <a class="link" href="signup.php">Sign up <small>Create a new account</small></a>
+        <a class="link" href="professor_session.php">Professor session <small>Professors only</small></a>
+        <a class="link" href="index.html">Search for a student <small>Live search</small></a>
+        <a class="link" href="init.php">Initialize database <small>Run once</small></a>
+    </main>
+</body>
+</html>
